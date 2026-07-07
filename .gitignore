@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+
+brain/
+frontend/node_modules/
+frontend/dist/
+
+.vscode/
+.idea/
+
+.DS_Store
